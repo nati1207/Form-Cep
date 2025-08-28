@@ -7,7 +7,7 @@ export default function App() {
       <Campos></Campos>
   );
 }
-
+                   
 const styles = StyleSheet.create({
   container: {
     flex: 1,
